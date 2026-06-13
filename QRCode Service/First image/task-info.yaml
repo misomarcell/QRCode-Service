@@ -1,0 +1,34 @@
+type: edu
+files:
+  - name: src/qrcodeapi/Application.java
+    visible: true
+    learner_created: false
+  - name: src/resources/application.properties
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: test/QRCodeApiTest.java
+    learner_created: false
+  - name: src/qrcodeapi/configuration/MessageConverter.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/services/QrImageService.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/controllers/ApiController.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/exceptions/QrCodeException.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/exceptions/ErrorResponse.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/385/stages/2291/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sat, 13 Jun 2026 12:17:36 UTC"
+record: -1
